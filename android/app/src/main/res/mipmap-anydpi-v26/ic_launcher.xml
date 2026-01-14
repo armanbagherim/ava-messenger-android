@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Use generated PNGs from mipmap as adaptive layers -->
+    <background android:drawable="@mipmap/ic_launcher_adaptive_back"/>
+    <foreground android:drawable="@mipmap/ic_launcher_adaptive_fore"/>
+    <!-- No monochrome asset provided -->
+</adaptive-icon>
